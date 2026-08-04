@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Undangan Resepsi HUT RI ke-81</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#b30000,#ff0000);
+color:white;
+text-align:center;
+}
+
+.cover{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+h1{
+font-size:34px;
+margin-bottom:15px;
+}
+
+h2{
+font-size:22px;
+margin:10px 0;
+}
+
+p{
+font-size:18px;
+margin:8px 0;
+}
+
+button{
+margin-top:30px;
+padding:15px 35px;
+font-size:18px;
+border:none;
+border-radius:40px;
+background:white;
+color:#b30000;
+cursor:pointer;
+font-weight:bold;
+}
+
+#isi{
+display:none;
+padding:30px;
+background:white;
+color:#333;
+border-radius:30px 30px 0 0;
+margin-top:-20px;
+}
+
+.card{
+max-width:700px;
+margin:auto;
+}
+
+.info{
+background:#f3f3f3;
+padding:15px;
+border-radius:15px;
+margin:15px 0;
+}
+
+.wa{
+display:inline-block;
+margin-top:20px;
+padding:15px 25px;
+background:#25D366;
+color:white;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+}
+
+.footer{
+margin-top:30px;
+font-size:15px;
+color:#777;
+}
+</style>
+
+</head>
+<body>
+
+<div class="cover" id="cover">
+
+<h1>🇮🇩</h1>
+
+<h2>UNDANGAN KEHORMATAN</h2>
+
+<h1>RESEPSI HUT RI KE-81</h1>
+
+<p>Kepada Yth.</p>
+
+<h2><b>Bapak Bangun Wardoyo & Ibu</b></h2>
+
+<button onclick="buka()">📩 Buka Undangan</button>
+
+</div>
+
+<div id="isi">
+
+<div class="card">
+
+<h1>🇮🇩 RESEPSI HUT RI KE-81 🇮🇩</h1>
+
+<p><br>
+Assalamu'alaikum Warahmatullahi Wabarakatuh.
+</p>
+
+<p>
+Dengan hormat, kami mengundang
+<b>Bapak Bangun Wardoyo beserta Ibu</b>
+untuk hadir dalam acara:
+</p>
+
+<div class="info">
+
+<h2>🎉 Resepsi HUT RI Ke-81</h2>
+
+<p>📅 Minggu, 23 Agustus 2026</p>
+
+<p>📍 Lapangan PJKA</p>
+
+<p>RT 03 RW 04 Tambakreja</p>
+
+<p>Cilacap Selatan</p>
+
+</div>
+
+<h2>Countdown</h2>
+
+<h1 id="countdown"></h1>
+
+<a class="wa"
+href="https://wa.me/"
+target="_blank">
+Konfirmasi Kehadiran
+</a>
+
+<div class="footer">
+
+<br><br>
+
+Hormat Kami
+
+<br><br>
+
+<b>Panitia HUT RI Ke-81</b><br>
+
+RT 03 RW 04 Tambakreja<br>
+
+Cilacap Selatan
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function buka(){
+
+document.getElementById("cover").style.display="none";
+
+document.getElementById("isi").style.display="block";
+
+}
+
+var tujuan=new Date("Aug 23, 2026 00:00:00").getTime();
+
+setInterval(function(){
+
+var sekarang=new Date().getTime();
+
+var jarak=tujuan-sekarang;
+
+var hari=Math.floor(jarak/(1000*60*60*24));
+
+document.getElementById("countdown").innerHTML=hari+" Hari Lagi";
+
+},1000);
+
+</script>
+
+</body>
+</html>
